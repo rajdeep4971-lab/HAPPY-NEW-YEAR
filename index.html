@@ -116,7 +116,7 @@
 
 <section class="scene" id="scene4"><canvas id="roses-canvas"></canvas><div id="gift-ui" aria-label="Open gift"><svg id="gift-svg" width="152" height="152" viewBox="0 0 180 180" fill="none"><ellipse cx="90" cy="156" rx="44" ry="7" fill="rgba(116,44,67,0.16)"/><path d="M46 84 L134 84 L130 150 L50 150 Z" fill="#e89ab0" stroke="#6e3545" stroke-width="2.4" stroke-linejoin="round"/><path d="M54 96 L124 142 M68 90 L128 130 M52 114 L106 149 M86 88 L131 118" stroke="#c96b86" stroke-width="1.3" stroke-linecap="round" opacity="0.7"/><rect x="82" y="84" width="16" height="66" fill="#d96b8a" stroke="#6e3545" stroke-width="1.8"/><path d="M38 66 L142 66 L139 87 L41 87 Z" fill="#f0a8bd" stroke="#6e3545" stroke-width="2.4" stroke-linejoin="round"/><rect x="82" y="66" width="16" height="21" fill="#d96b8a" stroke="#6e3545" stroke-width="1.8"/><path d="M90 65 C65 36, 36 46, 52 63 C63 72, 82 67, 90 65 Z" fill="#e58ca6" stroke="#6e3545" stroke-width="2.2"/><path d="M90 65 C115 36, 144 46, 128 63 C117 72, 98 67, 90 65 Z" fill="#e58ca6" stroke="#6e3545" stroke-width="2.2"/><circle cx="90" cy="65" r="8" fill="#cf5f80" stroke="#6e3545" stroke-width="2"/></svg><div class="caption">For you, Puchu Ma.</div><div class="hint">(tap to open)</div></div></section>
 
-<section class="scene" id="scene5"><p class="eyebrow">WHAT I&#x27;M MANIFESTING</p><h2>More of these, in 2027</h2><div id="photos" class="photos"></div></section>
+<section class="scene" id="scene5"><p class="eyebrow">WHAT I&#x27;M MANIFESTING</p><h2>Puchu Moment With Babeee</h2><div id="photos" class="photos"></div></section>
 
 <section class="scene" id="scene7"><p class="eyebrow">4 SECRET FOIL CARDS</p><h2>Scratch Each One</h2><div class="scratch-grid" id="scratch-grid"></div><div class="scratch-reset-row"><button type="button" class="scratch-reset-btn" id="scratch-reset-all">Reset All Foils âœ§</button></div></section>
 
@@ -195,12 +195,12 @@ if(b.id==='btn-yes'){$('#baby-reply').textContent='Ekhoni 40-ta puchuu ready! â™
 switch(b.dataset.action){case 'letter':$('.letter-cover').hidden=true;$('.letter').hidden=false;paused=true;break;case 'replay':paused=false;go(0)}});
 
 const defaultPhotos=[
-  {file:'1.jpeg',caption:'A Little Moment'},
-  {file:'2.jpeg',caption:'A Precious Memory'},
-  {file:'3.jpeg',caption:'A Favourite Smile'},
-  {file:'4.jpeg',caption:'Our Sweet Laugh'},
-  {file:'5.jpeg',caption:'Golden Evening'},
-  {file:'6.jpeg',caption:'Always With You'}
+  {file:'1.jpeg',caption:'A Beautiful Beginning'},
+  {file:'2.jpeg',caption:'A Day To Remember'},
+  {file:'3.jpeg',caption:'A Bond to Cherish'},
+  {file:'4.jpeg',caption:'A Picture Of Us'},
+  {file:'5.jpeg',caption:'A Moment Together'},
+  {file:'6.jpeg',caption:'Favourite View'}
 ];
 let photos=defaultPhotos.slice();
 try{const saved=JSON.parse(localStorage.getItem('romanticPhotos'));if(Array.isArray(saved)&&saved.length>=6)photos=saved;}catch(e){}
